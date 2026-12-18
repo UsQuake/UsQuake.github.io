@@ -222,7 +222,6 @@ code {
 .site-header {
   border-top: 2px solid var(--crimson);
   border-bottom: 1px solid var(--line);
-  padding: 0;
 }
 
 .site-header > .wrap {
@@ -232,11 +231,6 @@ code {
   gap: 1rem;
   padding-top: 1rem;
   padding-bottom: 0.9rem;
-}
-
-/* 본문 폭을 아주 살짝만 넓혀서 좌우 밸런스 조정 */
-.wrap {
-  max-width: 78ch;
 }
 
 /* 섹션 제목에 아주 얇은 좌측 앵커 */
