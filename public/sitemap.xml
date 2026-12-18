@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://usquake.github.io/</loc>
+    </url>
+    <url>
+        <loc>https://usquake.github.io/materials/</loc>
+    </url>
+    <url>
+        <loc>https://usquake.github.io/studies/</loc>
+    </url>
+    <url>
+        <loc>https://usquake.github.io/studies/2022-embed-afl-rs/</loc>
+    </url>
+    <url>
+        <loc>https://usquake.github.io/studies/2023-hello-rusty-jit/</loc>
+    </url>
+    <url>
+        <loc>https://usquake.github.io/studies/2024-rusty-power-method/</loc>
+    </url>
+    <url>
+        <loc>https://usquake.github.io/studies/2025-gpu-compiler-hack/</loc>
+    </url>
+</urlset>

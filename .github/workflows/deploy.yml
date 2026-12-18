@@ -17,6 +17,7 @@ jobs:
         with:
           submodules: recursive
       - name: Install Zola
+
         uses: shalzz/zola-deploy-action@v0.20.0
         env:
           BUILD_DIR: "."
