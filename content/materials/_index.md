@@ -6,8 +6,7 @@ sort_by = "title"
 ## Mathematic modeling
 
 ### Biological Neural Models
-  + [Abstract Representations of Associated Emotions in the
-Human Brain](https://pubmed.ncbi.nlm.nih.gov/25855179/)
+  + [Abstract Representations of Associated Emotions in the Human Brain](https://pubmed.ncbi.nlm.nih.gov/25855179/)
   + [Evolvable Neural Unit with Gaussian Mutation](https://arxiv.org/abs/1912.07589)
           
 ### Language Models
@@ -19,9 +18,9 @@ Human Brain](https://pubmed.ncbi.nlm.nih.gov/25855179/)
   + [Models of SSL, NYU Yann Le Cun](https://www.youtube.com/watch?v=AfqWt1rk7TE&t=421s)
     
 ### Graphics
-   + [RT-In-1-Weekend](https://raytracing.github.io/)
-   + [OpenGL Tutorial](https://opengl-tutorial.org/)
-   s
+  + [RT-In-1-Weekend](https://raytracing.github.io/)
+  + [OpenGL Tutorial](https://opengl-tutorial.org/)
+  
 ## Systems
 
 ### Compiler & PL

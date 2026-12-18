@@ -5,3 +5,52 @@ body { margin: 0; font: 16px/1.65 system-ui, -apple-system, sans-serif; }
 .site-header nav { display: flex; gap: 1rem; }
 a { color: inherit; }
 pre { padding: 0.9rem; overflow-x: auto; border-radius: 6px; }
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+}
+
+.profile-meta h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.handle {
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.affiliation {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.links {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 560px) {
+  .profile {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
