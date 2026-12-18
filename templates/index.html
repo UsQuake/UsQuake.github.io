@@ -12,8 +12,8 @@
     <p class="links">
       <a href="https://github.com/UsQuake">GitHub</a> ·
       <a href="mailto:akarumu0607@korea.ac.kr">Email</a> ·
-      <a href="/studies/">Studies</a> ·
-      <a href="/materials/">Materials</a>
+      <a href="https://orcid.org/0009-0007-4242-6244">ORCiD</a> ·
+      <a href="/researches/">Research</a>
     </p>
   </div>
 </section>
@@ -22,12 +22,12 @@
   {{ section.content | safe }}
 </section>
 
-{% set studies = get_section(path="studies/_index.md", ignore_missing=true) %}
-{% if studies and studies.pages %}
+{% set researches = get_section(path="researches/_index.md", ignore_missing=true) %}
+{% if researches and researches.pages %}
 <section class="block">
   <h2>Recent Studies</h2>
   <ul>
-    {% for page in studies.pages | slice(end=5) %}
+    {% for page in researches.pages | slice(end=5) %}
       <li><a href="{{ page.permalink }}">{{ page.title }}</a></li>
     {% endfor %}
   </ul>
