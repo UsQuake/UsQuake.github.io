@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  <title>{% block title %}{{ config.title | default(value="UsQuake") }}{% endblock %}</title>
   <link rel="stylesheet" href="{{ get_url(path='style.css', trailing_slash=false) }}">
 </head>
 <body>
   <header class="wrap site-header">
-    <a class="brand" href="{{ config.base_url }}">{{ config.title | default(value="UsQuake") }}</a>
+    <a class="brand" href="{{ config.base_url }}/">{{ config.title | default(value="UsQuake") }}</a>
+    {% set studies = get_section(path="studies/_index.md", ignore_missing=true) %}
+    {% set materials = get_section(path="materials/_index.md", ignore_missing=true) %}
     <nav>
-      <a href="{{ get_url(path='studies/_index.md') }}">Studies</a>
-      <a href="{{ get_url(path='materials/_index.md') }}">Materials</a>
+      <a href="{{ studies.permalink | default(value='/studies/') }}">Studies</a>
+      <a href="{{ materials.permalink | default(value='/materials/') }}">Materials</a>
     </nav>
   </header>
   <main class="wrap">
