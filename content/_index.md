@@ -31,7 +31,4 @@ I explore program checking grounded in *intuition*.
   - [ML to model physical rules](https://www.worldlabs.ai/)
   - [Simulation of H/W](https://youtu.be/irjFI32IIcs)
 
-### Index
-
-- [Studies](/studies/)
-- [Materials](/materials/)
+<!-- recent-research -->

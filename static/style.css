@@ -222,6 +222,37 @@ code {
 
 .site-header {
   border-top: 2px solid var(--crimson);
+  border-bottom: 1px solid var(--line);
+  padding: 0;
+}
+
+.site-header > .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 0.9rem;
+}
+
+/* 본문 폭을 아주 살짝만 넓혀서 좌우 밸런스 조정 */
+.wrap {
+  max-width: 78ch;
+}
+
+/* 섹션 제목에 아주 얇은 좌측 앵커 */
+.prose h2 {
+  padding-left: 0.65rem;
+  border-left: 3px solid color-mix(in srgb, var(--crimson) 55%, transparent);
+}
+
+/* 푸터 */
+.site-footer {
+  margin-top: 3.5rem;
+  padding: 1.25rem 0 2rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.85rem;
 }
 
 .affiliation strong,
