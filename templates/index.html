@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="prose">
+    {{ section.content | safe }}
+  </section>
+  {% set studies = get_section(path="studies/_index.md", ignore_missing=true) %}
+  {% if studies and studies.pages %}
+  <section class="block">
+    <h2>Recent Studies</h2>
+    <ul>
+      {% for page in studies.pages | slice(end=5) %}
+        <li><a href="{{ page.permalink }}">{{ page.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+{% endblock %}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ get_url(path='style.css', trailing_slash=false) }}">
+</head>
+<body>
+  <header class="wrap site-header">
+    <a class="brand" href="{{ config.base_url }}">{{ config.title | default(value="UsQuake") }}</a>
+    <nav>
+      <a href="{{ get_url(path='studies/_index.md') }}">Studies</a>
+      <a href="{{ get_url(path='materials/_index.md') }}">Materials</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

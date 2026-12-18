@@ -1,7 +1,6 @@
----
-layout: default
++++
 title: Fuzzing JavaScript Engines in Rust with AFL++
----
++++
 
 # Fuzzing JavaScript Engines in Rust
 ### Using AFL++ and LLVM Instrumentation
