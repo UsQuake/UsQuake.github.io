@@ -32,7 +32,7 @@ body {
 }
 
 .wrap {
-  max-width: 72ch;
+  max-width: 84ch;
   margin: 0 auto;
   padding: 1.5rem 1.25rem;
 }
@@ -96,12 +96,11 @@ a {
 .profile {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
+  gap: 2.25rem;
   margin: 2.25rem 0 2.5rem;
   padding-bottom: 2rem;
   border-bottom: 1px solid var(--line);
 }
-
 .avatar {
   width: 116px;
   height: 116px;
@@ -155,7 +154,7 @@ a {
 }
 
 .prose li {
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.6rem;
 }
 
 .prose ul ul {
