@@ -6,10 +6,12 @@
     {{ section.content | safe }}
   </div>
   {% if section.pages and section.extra.show_pages | default(value=true) %}
-  <ul>
-    {% for page in section.pages %}
-      <li><a href="{{ page.permalink }}">{{ page.title }}</a></li>
-    {% endfor %}
-  </ul>
+  <div class="prose">
+    <ul>
+      {% for page in section.pages %}
+        <li><a href="{{ page.permalink }}">{{ page.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
   {% endif %}
 {% endblock %}

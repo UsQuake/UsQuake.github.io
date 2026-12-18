@@ -1,7 +1,10 @@
 +++
 title = "Studies"
 sort_by = "title"
+[extra]
+show_pages = false
 +++
+
 
 ## Artificial Intelligence
 - [Built GPT from scratch in KR](https://gist.github.com/UsQuake/0ee8f92d03d5d8615e9d917e05154f1d)
