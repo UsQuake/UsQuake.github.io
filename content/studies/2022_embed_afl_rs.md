@@ -1,5 +1,5 @@
 +++
-title: Fuzzing JavaScript Engines in Rust with AFL++
+title = "Fuzzing JavaScript Engines in Rust with AFL++"
 +++
 
 # Fuzzing JavaScript Engines in Rust

@@ -1,5 +1,5 @@
 +++
-title: Hack GPU compiler with GPT-5 :)
+title = "Hack GPU compiler with GPT-5 :)"
 +++
 
 # How to add a lowering pass to the MESA NIR compiler

@@ -1,5 +1,5 @@
 +++
-title: "Rust로 고유값·고유벡터 찾기 (Power Method & Inverse Power Method)"
+title = "Rust로 고유값·고유벡터 찾기 (Power Method & Inverse Power Method)"
 +++
 
 # Rust로 고유값·고유벡터 찾기  
