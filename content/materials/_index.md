@@ -16,9 +16,13 @@ sort_by = "title"
 ### World Models
   + [V-JEPA2: Implementation of AMI](https://ai.meta.com/vjepa/)
   + [Models of SSL, NYU Yann Le Cun](https://www.youtube.com/watch?v=AfqWt1rk7TE&t=421s)
-    
+
+### Model checking
+  + [Abstract Interpretation](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf)
+  + [LEAN for formal proof](https://leanprover-community.github.io/mathematics_in_lean/)
+  
 ### Graphics
-  + [RT-In-1-Weekend](https://raytracing.github.io/)
+  + [Ray Tracing in One Weekend](https://raytracing.github.io/)
   + [OpenGL Tutorial](https://opengl-tutorial.org/)
   
 ## Systems
